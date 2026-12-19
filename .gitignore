@@ -1,0 +1,8 @@
+# nix build output symlink
+/result
+/prod.sh
+/*.txt
+
+# python
+__pycache__/
+*.pyc
